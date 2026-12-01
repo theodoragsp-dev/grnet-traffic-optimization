@@ -36,4 +36,7 @@ Allowing two candidate paths per traffic demand achieves the same optimal maximu
 
 ## Project Status
 
-Academic project — University of the Peloponnese.
+Course: Network Design and Management
+Department: Electrical and Computer Engineering
+Institution: University of the Peloponnese
+Academic Year: 2026–2027
